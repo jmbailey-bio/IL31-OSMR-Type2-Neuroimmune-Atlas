@@ -1,0 +1,14 @@
+{
+  "n_disease": 8,
+  "n_genes_ot": 8,
+  "n_clinvar_verified": 9,
+  "n_unpaired_tests": 87,
+  "n_paired_tests": 162,
+  "n_did_tests": 47,
+  "cohorts": [
+    "GSE210829",
+    "GSE121212",
+    "GSE157194",
+    "GSE130588"
+  ]
+}

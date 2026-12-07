@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-30c5b5d2d6f8",
+  "issued_at_utc": "2026-12-07T13:15:44Z",
+  "topic_id": "IL31-OSMR-TYPE2-NEUROIMMUNE",
+  "project": "frontier-immuno-autoimmune",
+  "workspace": "2026-12-07-immuno-il31-osmr-neuroimmune",
+  "pdf_filename": "IL31_OSMR_Type2_Neuroimmune_Atlas_Preprint.pdf",
+  "pdf_sha256": "b62423866b09db066e0fc6eac3fcebe1b345a2a0f572a63656bf375719ded443",
+  "pdf_bytes": 2819231,
+  "preproof_lint_passed": true,
+  "rigor_score": 88,
+  "rigor_grade": "A",
+  "proof_board": {
+    "proof1_forensics": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "proof2_visual_pdf": "antigravity/gemini-4-neon:xhigh",
+    "proof3_reviewer2_pi": "antigravity/gemini-4-neon:xhigh",
+    "final_signoff": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "independent_families": [
+      "antigravity",
+      "claudeagent"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-immuno-il31-osmr-neuroimmune\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (9 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_leaked_secrets\",\n    \"giti"
+}

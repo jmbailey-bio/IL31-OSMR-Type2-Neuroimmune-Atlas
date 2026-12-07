@@ -1,0 +1,10 @@
+comparison,reference_pdb,n_antibody,n_receptor_site,n_shared,jaccard,shared_uniprot_positions,rmsd_global_A,rmsd_core_A,n_core_le2A,n_common_ca,steric_site,n_fab_receptor_clashes_2_5A,coordinate_transfer,il4_il13_sequence_identity
+lebrikizumab vs tralokinumab on IL-13,4I77_vs_5L6Y,22,16,0,0.0,,0.887,0.616,78,82,Fab_vs_Fab,0,direct_same_cytokine_superposition,
+lebrikizumab (4I77) vs 3BPO IL4R site on IL-13,3BPO,22,15,8,0.2759,45 94 95 97 98 99 101 102,1.493,0.736,78,87,IL4R,805,direct_3BPO_human_IL13_superposition,
+lebrikizumab (4I77) vs 3BPO IL13RA1 site on IL-13,3BPO,22,16,0,0.0,,1.493,0.736,78,87,IL13RA1,0,direct_3BPO_human_IL13_superposition,
+tralokinumab (5L6Y) vs 3BPO IL4R site on IL-13,3BPO,16,15,1,0.0333,48,0.971,0.692,84,88,IL4R,0,direct_3BPO_human_IL13_superposition,
+tralokinumab (5L6Y) vs 3BPO IL13RA1 site on IL-13,3BPO,16,16,8,0.3333,47 48 51 137 140 141 142 143,0.971,0.692,84,88,IL13RA1,2575,direct_3BPO_human_IL13_superposition,
+lebrikizumab cross-cytokine guard vs 3BPN IL-4/IL4R,3BPN,22,0,0,,,13.442,,0,75,IL4R,0,withheld_core_below_40,0.347
+lebrikizumab cross-cytokine guard vs 3BPN IL-4/IL13RA1,3BPN,22,0,0,,,13.442,,0,75,IL13RA1,0,withheld_core_below_40,0.347
+tralokinumab cross-cytokine guard vs 3BPN IL-4/IL4R,3BPN,16,0,0,,,13.442,,0,75,IL4R,0,withheld_core_below_40,0.347
+tralokinumab cross-cytokine guard vs 3BPN IL-4/IL13RA1,3BPN,16,0,0,,,13.442,,0,75,IL13RA1,0,withheld_core_below_40,0.347

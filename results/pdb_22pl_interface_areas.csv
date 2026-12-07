@@ -1,0 +1,7 @@
+interface,chain_a,role_a,chain_b,role_b,buried_area_A2,burial_side_a_A2,burial_side_b_A2,context
+IL31-IL31RA site 2,A,IL31,B,IL31RA,795.75,819.2,772.3,ternary coordinate ablation
+IL31-OSMR site 3,A,IL31,C,OSMR,657.41,670.62,644.19,ternary coordinate ablation
+IL31RA-OSMR receptor contact,B,IL31RA,C,OSMR,0.0,0.0,0.0,ternary coordinate ablation
+IL31-IL31RA isolated pair,A,IL31,B,IL31RA,795.75,,,pairwise subcomplex
+IL31-OSMR isolated pair,A,IL31,C,OSMR,657.41,,,pairwise subcomplex
+IL31RA-OSMR isolated pair,B,IL31RA,C,OSMR,0.0,,,pairwise subcomplex

@@ -1,0 +1,7 @@
+comparison_id,n_shared_safetyreportids_excluded,n_a_after,n_b_after,weber_note
+PN_nemo_vs_dupi,202,5202,11193,MedDRA LLT Prurigo nodularis maps to PT Neurodermatitis; US-only sensitivity retains 4965/5202 nemolizumab and 10971/11193 dupilumab cases; AD-only lebrikizumab/tralokinumab crossover <=2.03%
+AD_nemo_vs_leb,23,7173,1238,Quarterly ASCII extract through 2026Q3 (FDA DELETE applied + latest caseversion); launch-year Weber reporting still applies
+AD_nemo_vs_tral,26,7170,2625,Quarterly ASCII extract through 2026Q3 (FDA DELETE applied + latest caseversion); launch-year Weber reporting still applies
+AD_nemo_vs_dupi,540,6656,105679,Quarterly ASCII extract through 2026Q3 (FDA DELETE applied + latest caseversion); launch-year Weber reporting still applies
+AD_leb_vs_tral,17,1265,3107,Quarterly ASCII extract through 2026Q3 (FDA DELETE applied + latest caseversion); launch-year Weber reporting still applies
+AD_leb_vs_dupi,398,884,119848,Quarterly ASCII extract through 2026Q3 (FDA DELETE applied + latest caseversion); launch-year Weber reporting still applies

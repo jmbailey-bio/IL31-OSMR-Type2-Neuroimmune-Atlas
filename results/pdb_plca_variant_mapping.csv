@@ -1,0 +1,7 @@
+gene,clinvar_protein_change,clinvar_clinical_significance,uniprot_pos,uniprot_domain,pdb_id,mapping_status,expressed_construct_min,expressed_construct_max,modeled_uniprot_min,modeled_uniprot_max,rasa_pct,min_distance_to_other_chains_A
+OSMR,p.Ile691Thr,Likely pathogenic,691,Fibronectin type-III 4,22PL,truncated_from_expressed_construct,28,332,37,327,,
+OSMR,p.Gly618Ala,Pathogenic,618,Fibronectin type-III 3,22PL,truncated_from_expressed_construct,28,332,37,327,,
+OSMR,p.Pro694Leu,Pathogenic/Likely pathogenic,694,Fibronectin type-III 4,22PL,truncated_from_expressed_construct,28,332,37,327,,
+OSMR,p.Asp647Val,Pathogenic,647,Fibronectin type-III 4,22PL,truncated_from_expressed_construct,28,332,37,327,,
+OSMR,p.Val631Met,Uncertain significance,631,Fibronectin type-III 4,22PL,truncated_from_expressed_construct,28,332,37,327,,
+IL31RA,p.Ser521Phe,Pathogenic,489,Fibronectin type-III 5,22PL,truncated_from_expressed_construct,20,225,20,225,,

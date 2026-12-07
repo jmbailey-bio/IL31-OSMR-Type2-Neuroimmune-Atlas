@@ -1,0 +1,13 @@
+comparison_id,drug,n_with_dates,n_total,median_start_to_stop_or_receipt_days,iqr_low,iqr_high,duration_definition
+PN_nemo_vs_dupi,NEMOLIZUMAB,1095,5202,0.0,0.0,0.0,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)
+PN_nemo_vs_dupi,DUPILUMAB,1958,11193,32.0,0.0,204.0,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)
+AD_nemo_vs_leb,NEMOLIZUMAB,1146,7173,0.0,0.0,0.0,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)
+AD_nemo_vs_leb,LEBRIKIZUMAB,233,1238,34.0,14.0,92.0,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)
+AD_nemo_vs_tral,NEMOLIZUMAB,1146,7170,0.0,0.0,0.0,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)
+AD_nemo_vs_tral,TRALOKINUMAB,402,2625,123.5,42.2,314.5,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)
+AD_nemo_vs_dupi,NEMOLIZUMAB,1135,6656,0.0,0.0,0.0,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)
+AD_nemo_vs_dupi,DUPILUMAB,16833,105679,99.0,0.0,405.0,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)
+AD_leb_vs_tral,LEBRIKIZUMAB,242,1265,31.5,14.0,90.5,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)
+AD_leb_vs_tral,TRALOKINUMAB,451,3107,119.0,42.0,273.5,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)
+AD_leb_vs_dupi,LEBRIKIZUMAB,235,884,30.0,14.0,90.0,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)
+AD_leb_vs_dupi,DUPILUMAB,19603,119848,100.0,0.0,414.0,median start-to-stop/receipt duration from FAERS THER START_DT/END_DT or DEMO FDA_DT (n with dates / n reports; not time-to-onset)

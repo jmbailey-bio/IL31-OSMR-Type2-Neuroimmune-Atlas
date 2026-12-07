@@ -1,0 +1,5 @@
+pdb_id,role,partner_ablation,n_residues_delta_gt_1A2,radius_of_gyration_A,mean_pairwise_ca_distance_A,hydrophobic_fraction,charged_fraction,mean_delta_sasa_A2,max_delta_sasa_A2
+22PL,IL31,buried_by_IL31RA,20,9.627,12.853,0.2,0.6,40.914,102.177
+22PL,IL31,buried_by_OSMR,17,8.104,10.887,0.235,0.529,39.448,97.066
+22PL,IL31RA,buried_by_IL31,21,9.937,13.151,0.333,0.429,36.76,85.503
+22PL,OSMR,buried_by_IL31,19,8.697,11.612,0.368,0.368,33.893,128.124

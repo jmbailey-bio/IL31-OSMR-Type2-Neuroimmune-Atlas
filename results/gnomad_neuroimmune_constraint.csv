@@ -1,0 +1,9 @@
+gene,ensembl_id,approved_name,gnomad_lof_oe,gnomad_loeuf,gnomad_pli,gnomad_lof_obs,gnomad_lof_exp,gnomad_mis_z,gnomad_mis_oe,constraint_source
+IL31,ENSG00000204671,interleukin 31,1.022,1.844,0.0009809799958020449,8,7.83,1.2967,0.788,Open Targets Platform v4 GraphQL geneticConstraint (gnomAD)
+IL31RA,ENSG00000164509,interleukin 31 receptor A,0.7886,0.9679,4.619000115143564e-18,66,83.7,1.708,0.8679,Open Targets Platform v4 GraphQL geneticConstraint (gnomAD)
+OSMR,ENSG00000145623,oncostatin M receptor,0.8105,0.975,1.5145999375966246e-22,81,99.94,0.6838,0.9528,Open Targets Platform v4 GraphQL geneticConstraint (gnomAD)
+IL4R,ENSG00000077238,interleukin 4 receptor,0.4098,0.6147,0.30757999420166016,17,41.48,0.912,0.9338,Open Targets Platform v4 GraphQL geneticConstraint (gnomAD)
+IL13RA1,ENSG00000131724,interleukin 13 receptor subunit alpha 1,0.4141,0.6473,0.2768999934196472,14,33.81,0.3294,0.9573,Open Targets Platform v4 GraphQL geneticConstraint (gnomAD)
+IL13,ENSG00000169194,interleukin 13,0.8115,1.4161,0.001701100030913949,9,11.09,0.0475,0.9918,Open Targets Platform v4 GraphQL geneticConstraint (gnomAD)
+IL4,ENSG00000113520,interleukin 4,0.5733,0.9724,0.013794999569654465,10,17.44,0.4267,0.927,Open Targets Platform v4 GraphQL geneticConstraint (gnomAD)
+TSLP,ENSG00000145777,thymic stromal lymphopoietin,0.9668,1.5665,7.048300176393241e-05,12,12.41,-1.0034,1.1709,Open Targets Platform v4 GraphQL geneticConstraint (gnomAD)

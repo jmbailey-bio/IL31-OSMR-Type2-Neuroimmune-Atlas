@@ -1,0 +1,64 @@
+{
+  "data_source": "FDA FAERS ASCII quarterly files 2024Q3-2026Q3",
+  "openfda_api": "HTTP 429 OVER_RATE_LIMIT; Retry-After indicated the unauthenticated daily quota",
+  "extract_max_fda_dt": "20260930",
+  "window_requested_end": "20261231",
+  "quarter_2026Q4": "not posted",
+  "n_deleted_primaryids_excluded": 104,
+  "n_total_indicated_pool_all_dates": 159394,
+  "n_index_biologic_all_dates": 153903,
+  "n_index_biologic_post_20240812": 148863,
+  "n_codrug_only_background_pool": 5491,
+  "n_index_pre_20240812_excluded": 5040,
+  "n_endpoint_rows": 840,
+  "n_ddi_scenarios": 10,
+  "n_demographic_profiles": 33,
+  "pn_meddra_audit": {
+    "NEMOLIZUMAB": {
+      "n_total": 5404,
+      "n_us": 5163,
+      "us_pct": 95.5,
+      "n_literal_prurigo": 14
+    },
+    "DUPILUMAB": {
+      "n_total": 11395,
+      "n_us": 11169,
+      "us_pct": 98.0,
+      "n_literal_prurigo": 90
+    }
+  },
+  "ad_only_neurodermatitis_specificity_bound": {
+    "LEBRIKIZUMAB": {
+      "n_pn_term": 16,
+      "n_ad_term": 1282,
+      "pn_to_ad_pct": 1.25
+    },
+    "TRALOKINUMAB": {
+      "n_pn_term": 65,
+      "n_ad_term": 3204,
+      "pn_to_ad_pct": 2.03
+    }
+  },
+  "serious_definition": "Any FAERS outcome code DE, LT, HO, DS, CA, RI, or OT",
+  "suspect_definition": "role_cod PS mapped to drugcharacterization 1",
+  "brand_tokens_matched": {
+    "NEMOLIZUMAB": [
+      "NEMOLIZUMAB",
+      "NEMLUVIO",
+      "MITCHGA"
+    ],
+    "DUPILUMAB": [
+      "DUPILUMAB",
+      "DUPIXENT"
+    ],
+    "LEBRIKIZUMAB": [
+      "LEBRIKIZUMAB",
+      "EBGLYSS"
+    ],
+    "TRALOKINUMAB": [
+      "TRALOKINUMAB",
+      "ADBRY",
+      "ADTRALZA"
+    ]
+  }
+}

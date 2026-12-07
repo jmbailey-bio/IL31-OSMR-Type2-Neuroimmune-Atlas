@@ -1,0 +1,28 @@
+gene,uniprot_acc,protein_length,feature_type,description,start,end
+OSMR,Q99650,979,Signal,Signal,1,27
+OSMR,Q99650,979,Chain,Oncostatin-M-specific receptor subunit beta,28,979
+OSMR,Q99650,979,Topological domain,Extracellular,28,740
+OSMR,Q99650,979,Transmembrane,Helical,741,761
+OSMR,Q99650,979,Topological domain,Cytoplasmic,762,979
+OSMR,Q99650,979,Domain,Fibronectin type-III 1,335,428
+OSMR,Q99650,979,Domain,Fibronectin type-III 2,433,528
+OSMR,Q99650,979,Domain,Fibronectin type-III 3,529,623
+OSMR,Q99650,979,Domain,Fibronectin type-III 4,625,736
+IL31RA,Q8NI17,732,Signal,Signal,1,19
+IL31RA,Q8NI17,732,Chain,Interleukin-31 receptor subunit alpha,20,732
+IL31RA,Q8NI17,732,Topological domain,Extracellular,20,519
+IL31RA,Q8NI17,732,Transmembrane,Helical,520,540
+IL31RA,Q8NI17,732,Topological domain,Cytoplasmic,541,732
+IL31RA,Q8NI17,732,Domain,Fibronectin type-III 1,24,122
+IL31RA,Q8NI17,732,Domain,Fibronectin type-III 2,124,225
+IL31RA,Q8NI17,732,Domain,Fibronectin type-III 3,223,315
+IL31RA,Q8NI17,732,Domain,Fibronectin type-III 4,319,416
+IL31RA,Q8NI17,732,Domain,Fibronectin type-III 5,421,515
+IL4R,P24394,825,Signal,Signal,1,25
+IL4R,P24394,825,Chain,Interleukin-4 receptor subunit alpha,26,825
+IL4R,P24394,825,Topological domain,Extracellular,26,232
+IL4R,P24394,825,Transmembrane,Helical,233,256
+IL4R,P24394,825,Topological domain,Cytoplasmic,257,825
+IL4R,P24394,825,Domain,Fibronectin type-III,125,224
+IL13,P35225,146,Signal,Signal,1,24
+IL13,P35225,146,Chain,Interleukin-13,25,146

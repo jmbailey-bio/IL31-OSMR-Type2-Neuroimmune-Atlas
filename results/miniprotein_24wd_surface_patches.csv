@@ -1,0 +1,6 @@
+pdb_id,construct_name,segment,resseq_range,n_residues,n_exposed_rasa_ge25,exposed_acidic_DE,exposed_basic_KRH,exposed_hydrophobic,segment_sasa_A2,n_cap_residues,structural_note
+24WD,Binder-82-O32-M2,HELX_P1,2-39,38,23,7,10,5,2692.3,"D2,E3",N-cap acidic residues (D2/E3) stabilize HELX_P1 macrodipole; rational mutational engineering requires experimental IL-4Ra co-complex
+24WD,Binder-82-O32-M2,HELX_P2,42-79,38,19,9,6,1,2057.6,"S42,P43",Apo crystallographic helix segment; interface orientation pending IL-4Ra co-complex
+24WD,Binder-82-O32-M2,HELX_P3,82-95,14,10,2,3,4,878.8,"E82,Y83",Apo crystallographic helix segment; interface orientation pending IL-4Ra co-complex
+24WD,Binder-82-O32-M2,HELX_P4,95-100,5,4,2,0,1,350.3,"E96,I97",Apo crystallographic helix segment; interface orientation pending IL-4Ra co-complex
+24WD,Binder-82-O32-M2,HELX_P5,104-119,16,9,2,1,3,926.2,"T104,L105",Apo crystallographic helix segment; interface orientation pending IL-4Ra co-complex

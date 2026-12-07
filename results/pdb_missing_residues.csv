@@ -1,0 +1,20 @@
+pdb_id,chain_id,role,identity_to_best_uniprot,seqres_length,n_observed_residues,label_seq_min,label_seq_max,n_internal_missing,n_terminal_missing,construct_uniprot_min,construct_uniprot_max,substitutions_vs_uniprot
+22PL,A,IL31,1.0,141,127,8,134,0,14,24,164,
+22PL,B,IL31RA,1.0,212,206,1,206,0,6,20,225,
+22PL,C,OSMR,1.0,311,252,10,300,39,20,28,332,
+24WD,A,binder,0.347,128,121,2,122,0,7,0,127,
+6WGL,A,binder,0.438,234,222,1,224,2,10,1,234,
+6WGL,B,binder,0.372,217,216,1,216,0,1,1,217,
+6WGL,C,IL4R,0.994,218,178,1,196,18,22,26,232,C207L(conflict)
+3BPN,A,IL4,1.0,129,126,3,128,0,3,25,153,
+3BPN,B,IL4R,0.98,205,199,3,201,0,6,27,227,N53Q(engineered mutation); N98Q(engineered mutation); N134Q(engineered mutation); N176Q(engineered mutation)
+3BPN,C,IL13RA1,1.0,314,295,2,310,14,5,29,342,
+3BPO,A,IL13,1.0,127,98,2,113,14,15,20,145,
+3BPO,B,IL4R,0.979,205,198,2,199,0,7,27,227,N53Q(engineered mutation); N98Q(engineered mutation); N134Q(engineered mutation); N176Q(engineered mutation)
+3BPO,C,IL13RA1,1.0,314,286,4,314,25,3,29,342,
+4I77,H,binder,0.408,219,219,1,219,0,0,1,214,
+4I77,L,binder,0.469,218,218,1,218,0,0,1,214,
+4I77,Z,IL13,1.0,112,97,7,107,4,11,35,146,
+5L6Y,C,IL13,0.989,112,94,4,112,15,3,35,146,Q144R
+5L6Y,H,binder,0.429,238,232,2,238,5,1,1,237,
+5L6Y,L,binder,0.467,214,212,2,213,0,2,1,214,

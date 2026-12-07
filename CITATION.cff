@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Comparative Genetics, Skin Transcriptomics, Structural Epitopes, and Pharmacovigilance of IL-31 and Type 2 Biologics in Chronic Pruritus"
+message: "If you use this work, please cite it."
+type: software
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    email: jacob.michael.bailey@gmail.com
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+repository-code: "https://github.com/jmbailey-bio/IL31-OSMR-Type2-Neuroimmune-Atlas"
+doi: "10.5281/zenodo.24935903"
+date-released: 2026-12-07
+license: MIT

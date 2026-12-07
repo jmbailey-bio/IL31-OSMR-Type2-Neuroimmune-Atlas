@@ -1,0 +1,65 @@
+gene,ensembl_id,disease_id,ontology_name,clinical_name,ot_overall_score,association_row_present,genetic_association,clinical,literature,affected_pathway,rna_expression,animal_model
+IL31,ENSG00000204671,MONDO_0026045,prurigo nodularis,prurigo nodularis,0.01931,True,0.0,0.0,0.158818,0.0,0.0,0.0
+IL31,ENSG00000204671,MONDO_0004980,atopic eczema,atopic dermatitis,0.21928,True,0.312503,0.0,0.963925,0.0,0.0,0.0
+IL31,ENSG00000204671,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.014805,True,0.0,0.0,0.121762,0.0,0.0,0.0
+IL31,ENSG00000204671,MONDO_0044212,chronic idiopathic urticaria,chronic spontaneous urticaria,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+IL31,ENSG00000204671,MONDO_0005083,psoriasis,psoriasis,0.128891,True,0.166872,0.0,0.851487,0.0,0.0,0.0
+IL31,ENSG00000204671,MONDO_0004979,asthma,asthma,0.154322,True,0.21433,0.0,0.790364,0.0,0.0,0.0
+IL31,ENSG00000204671,MONDO_0005361,eosinophilic esophagitis,eosinophilic esophagitis,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+IL31,ENSG00000204671,EFO_1002029,chronic rhinosinusitis with nasal polyps,chronic rhinosinusitis with nasal polyps,0.005174,True,0.0,0.0,0.042555,0.0,0.0,0.0
+IL31RA,ENSG00000164509,MONDO_0026045,prurigo nodularis,prurigo nodularis,0.493732,True,0.0,0.808599,0.071055,0.0,0.0,0.0
+IL31RA,ENSG00000164509,MONDO_0004980,atopic eczema,atopic dermatitis,0.560199,True,0.0,0.902868,0.372339,0.0,0.0,0.0
+IL31RA,ENSG00000164509,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+IL31RA,ENSG00000164509,MONDO_0044212,chronic idiopathic urticaria,chronic spontaneous urticaria,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+IL31RA,ENSG00000164509,MONDO_0005083,psoriasis,psoriasis,0.006922,True,0.0,0.006079,0.033436,0.0,0.045196,0.0
+IL31RA,ENSG00000164509,MONDO_0004979,asthma,asthma,0.046041,True,0.0,0.0,0.37867,0.0,0.0,0.0
+IL31RA,ENSG00000164509,MONDO_0005361,eosinophilic esophagitis,eosinophilic esophagitis,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+IL31RA,ENSG00000164509,EFO_1002029,chronic rhinosinusitis with nasal polyps,chronic rhinosinusitis with nasal polyps,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+OSMR,ENSG00000145623,MONDO_0026045,prurigo nodularis,prurigo nodularis,0.075174,True,0.0,0.121586,0.041385,0.0,0.0,0.0
+OSMR,ENSG00000145623,MONDO_0004980,atopic eczema,atopic dermatitis,0.482345,True,0.774382,0.060793,0.172832,0.0,0.0,0.0
+OSMR,ENSG00000145623,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+OSMR,ENSG00000145623,MONDO_0044212,chronic idiopathic urticaria,chronic spontaneous urticaria,0.073916,True,0.0,0.121586,0.0,0.0,0.0,0.0
+OSMR,ENSG00000145623,MONDO_0005083,psoriasis,psoriasis,0.299557,True,0.489792,0.0,0.028877,0.0,0.046307,0.0
+OSMR,ENSG00000145623,MONDO_0004979,asthma,asthma,0.0085,True,0.0,0.0,0.069912,0.0,0.0,0.0
+OSMR,ENSG00000145623,MONDO_0005361,eosinophilic esophagitis,eosinophilic esophagitis,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+OSMR,ENSG00000145623,EFO_1002029,chronic rhinosinusitis with nasal polyps,chronic rhinosinusitis with nasal polyps,0.002217,True,0.0,0.0,0.018238,0.0,0.0,0.0
+IL4R,ENSG00000077238,MONDO_0026045,prurigo nodularis,prurigo nodularis,0.35392,True,0.0,0.580015,0.043146,0.0,0.0,0.0
+IL4R,ENSG00000077238,MONDO_0004980,atopic eczema,atopic dermatitis,0.700888,True,0.59791,0.984793,0.820351,0.0,0.032518,0.0
+IL4R,ENSG00000077238,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.417639,True,0.0,0.684598,0.047728,0.0,0.0,0.0
+IL4R,ENSG00000077238,MONDO_0044212,chronic idiopathic urticaria,chronic spontaneous urticaria,0.331595,True,0.0,0.545449,0.0,0.0,0.0,0.0
+IL4R,ENSG00000077238,MONDO_0005083,psoriasis,psoriasis,0.378187,True,0.614372,0.006079,0.076418,0.0,0.112769,0.0
+IL4R,ENSG00000077238,MONDO_0004979,asthma,asthma,0.745038,True,0.947392,0.9691,0.654675,0.0,0.0,0.402724
+IL4R,ENSG00000077238,MONDO_0005361,eosinophilic esophagitis,eosinophilic esophagitis,0.369737,True,0.0,0.592749,0.308814,0.0,0.0,0.0
+IL4R,ENSG00000077238,EFO_1002029,chronic rhinosinusitis with nasal polyps,chronic rhinosinusitis with nasal polyps,0.327414,True,0.410432,0.428833,0.320829,0.0,0.0,0.0
+IL13RA1,ENSG00000131724,MONDO_0026045,prurigo nodularis,prurigo nodularis,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+IL13RA1,ENSG00000131724,MONDO_0004980,atopic eczema,atopic dermatitis,0.029396,True,0.0,0.0,0.241774,0.0,0.0,0.0
+IL13RA1,ENSG00000131724,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+IL13RA1,ENSG00000131724,MONDO_0044212,chronic idiopathic urticaria,chronic spontaneous urticaria,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+IL13RA1,ENSG00000131724,MONDO_0005083,psoriasis,psoriasis,0.001478,True,0.0,0.0,0.012159,0.0,0.0,0.0
+IL13RA1,ENSG00000131724,MONDO_0004979,asthma,asthma,0.046147,True,0.0,0.0,0.37633,0.0,0.012836,0.0
+IL13RA1,ENSG00000131724,MONDO_0005361,eosinophilic esophagitis,eosinophilic esophagitis,0.057192,True,0.0,0.0,0.470382,0.0,0.0,0.0
+IL13RA1,ENSG00000131724,EFO_1002029,chronic rhinosinusitis with nasal polyps,chronic rhinosinusitis with nasal polyps,0.001478,True,0.0,0.0,0.012159,0.0,0.0,0.0
+IL13,ENSG00000169194,MONDO_0026045,prurigo nodularis,prurigo nodularis,0.034399,True,0.05207,0.0,0.090263,0.0,0.0,0.0
+IL13,ENSG00000169194,MONDO_0004980,atopic eczema,atopic dermatitis,0.747016,True,0.928374,0.975202,0.96704,0.0,0.0,0.0
+IL13,ENSG00000169194,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.013906,True,0.0,0.0,0.114371,0.0,0.0,0.0
+IL13,ENSG00000169194,MONDO_0044212,chronic idiopathic urticaria,chronic spontaneous urticaria,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0
+IL13,ENSG00000169194,MONDO_0005083,psoriasis,psoriasis,0.569782,True,0.913284,0.007599,0.462385,0.0,0.0,0.0
+IL13,ENSG00000169194,MONDO_0004979,asthma,asthma,0.699837,True,0.959172,0.663502,0.978607,0.0,0.085088,0.296245
+IL13,ENSG00000169194,MONDO_0005361,eosinophilic esophagitis,eosinophilic esophagitis,0.39051,True,0.0,0.596399,0.919213,0.0,0.0,0.0
+IL13,ENSG00000169194,EFO_1002029,chronic rhinosinusitis with nasal polyps,chronic rhinosinusitis with nasal polyps,0.416807,True,0.572866,0.425552,0.286255,0.0,0.0,0.0
+IL4,ENSG00000113520,MONDO_0026045,prurigo nodularis,prurigo nodularis,0.021272,True,0.030983,0.0,0.080158,0.0,0.0,0.0
+IL4,ENSG00000113520,MONDO_0004980,atopic eczema,atopic dermatitis,0.398317,True,0.60721,0.0,0.959842,0.0,0.0,0.0
+IL4,ENSG00000113520,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.015758,True,0.0,0.0,0.129605,0.0,0.0,0.0
+IL4,ENSG00000113520,MONDO_0044212,chronic idiopathic urticaria,chronic spontaneous urticaria,0.009239,True,0.0,0.0,0.075991,0.0,0.0,0.0
+IL4,ENSG00000113520,MONDO_0005083,psoriasis,psoriasis,0.338562,True,0.539768,0.0,0.342807,0.0,0.0,0.0
+IL4,ENSG00000113520,MONDO_0004979,asthma,asthma,0.465513,True,0.700179,0.151983,0.973366,0.0,0.0,0.0
+IL4,ENSG00000113520,MONDO_0005361,eosinophilic esophagitis,eosinophilic esophagitis,0.076365,True,0.0,0.0,0.628074,0.0,0.0,0.0
+IL4,ENSG00000113520,EFO_1002029,chronic rhinosinusitis with nasal polyps,chronic rhinosinusitis with nasal polyps,0.037842,True,0.0,0.0,0.311239,0.0,0.0,0.0
+TSLP,ENSG00000145777,MONDO_0026045,prurigo nodularis,prurigo nodularis,0.007371,True,0.0,0.0,0.060624,0.0,0.0,0.0
+TSLP,ENSG00000145777,MONDO_0004980,atopic eczema,atopic dermatitis,0.146479,True,0.119927,0.143539,0.958687,0.0,0.0,0.0
+TSLP,ENSG00000145777,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.016611,True,0.0,0.0,0.136616,0.0,0.0,0.0
+TSLP,ENSG00000145777,MONDO_0044212,chronic idiopathic urticaria,chronic spontaneous urticaria,0.073916,True,0.0,0.121586,0.0,0.0,0.0,0.0
+TSLP,ENSG00000145777,MONDO_0005083,psoriasis,psoriasis,0.102934,True,0.0,0.0,0.846591,0.0,0.0,0.0
+TSLP,ENSG00000145777,MONDO_0004979,asthma,asthma,0.736247,True,0.942556,0.953831,0.972022,0.0,0.0,0.0
+TSLP,ENSG00000145777,MONDO_0005361,eosinophilic esophagitis,eosinophilic esophagitis,0.42646,True,0.574802,0.425552,0.913693,0.0,0.0,0.0
+TSLP,ENSG00000145777,EFO_1002029,chronic rhinosinusitis with nasal polyps,chronic rhinosinusitis with nasal polyps,0.543957,True,0.772685,0.427071,0.689156,0.0,0.0,0.0
