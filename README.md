@@ -2,7 +2,7 @@
 
 Passed internal AI review (2026-12-07).
 
-[![Verified Reproducible](https://github.com/jmbailey-bio/IL31-OSMR-Type2-Neuroimmune-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/IL31-OSMR-Type2-Neuroimmune-Atlas/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/IL31-OSMR-Type2-Neuroimmune-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/IL31-OSMR-Type2-Neuroimmune-Atlas/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24935903.svg)](https://doi.org/10.5281/zenodo.24935903)
 
 Retrospective multi-modal translational comparison of IL-31/IL-31RA/OSMR neuroimmune pruritus signaling (nemolizumab) versus IL-4Rα and IL-13 biologics (dupilumab, lebrikizumab, tralokinumab) in prurigo nodularis and atopic dermatitis. Built from 100% live primary data across Open Targets v4, gnomAD, UniProtKB (sequences and domain features), ClinVar, four NCBI GEO skin cohorts, 2026 Drugs@FDA and DailyMed prescribing information, FDA FAERS quarterly ASCII extracts (2024Q3–2026Q3 through 2026-09-30), seven RCSB PDB experimental structures (22PL, 24WD, 6WGL, 3BPN, 3BPO, 4I77, 5L6Y), PubChem, and ChEMBL. Observational and hypothesis-generating; not clinical advice.
