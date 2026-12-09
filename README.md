@@ -1,5 +1,7 @@
 # Comparative Genetics, Skin Transcriptomics, Structural Epitopes, and Pharmacovigilance of IL-31 and Type 2 Biologics in Chronic Pruritus
 
+Passed internal AI review (2026-12-07).
+
 [![Verified Reproducible](https://github.com/jmbailey-bio/IL31-OSMR-Type2-Neuroimmune-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/IL31-OSMR-Type2-Neuroimmune-Atlas/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24935903.svg)](https://doi.org/10.5281/zenodo.24935903)
 
